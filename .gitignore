@@ -1,0 +1,29 @@
+# 签名与密钥（绝不入库）
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+local.properties
+keystore.properties
+
+# 构建产物
+build/
+build-api102/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# 依赖 jar 不入库，构建脚本自动下载（libxposed 走 Maven 中央，Xposed 82 走 api.xposed.info）
+libs/*.jar
+libs/*.aar
+
+# 诊断与下载文件
+诊断.txt
+*.mp4
+
+# 系统与编辑器
+.DS_Store
+.idea/
+*.iml
